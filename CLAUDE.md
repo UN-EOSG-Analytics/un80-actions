@@ -1,10 +1,26 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
 ## Project Overview
 
 UN80 Actions Dashboard — a static public Next.js site tracking UN80 Initiative work packages and action items. Data flows from Excel → Power Automate → GitHub → `public/data/actions.json` (daily refresh). The app is a **static export** (`output: 'export'` in `next.config.ts`), deployed to GitHub Pages with no server-side runtime.
 
+**Branches are different codebases**: `main` is this static dashboard. `app` / `app-dev` hold a separate database-backed app (PostgreSQL, auth, `src/features/`) with its own CLAUDE.md. Check `git branch --show-current` before trusting either document.
+
+**Next.js docs**: Next 16 differs from training data. Before Next.js work, read the relevant doc in `node_modules/next/dist/docs/`.
+
+## Data Pipeline
+
+1. Power Automate pushes the Excel export to `data/input/actions_raw.json` on `main` (commits titled "automated data update [Power Automate]", roughly daily, so pull before pushing).
+2. `.github/workflows/process_actions_data.yml` runs `python/prepare_actions_data.py`, which cleans the raw JSON and writes `public/data/actions.json`. The script asserts an exact record count and fails if any column is entirely null (a broken export).
+3. `.github/workflows/nextjs_to_github_pages.yml` builds `/out` and deploys to GitHub Pages on push to `main` and after step 2 completes.
+
+Don't hand-edit `public/data/actions.json`: the next run regenerates it. Change `prepare_actions_data.py` instead.
+
 ## Architecture
 
-- **Single data source**: `public/data/actions.json` is imported at build time in `src/lib/actions.ts` (direct JSON import, not `fetch`). Data is computed once on module load in `src/hooks/useActions.ts` — no loading states needed.
+- **Single data source**: `public/data/actions.json` is imported at build time in `src/lib/actions.ts` (direct JSON import, not `fetch`). Data is computed once on module load in `src/hooks/useActions.ts` — no loading states needed. Other JSON in `public/data/` (e.g. `products_timeline.json`) is imported through the `@data/*` path alias, which points to `public/data/*`.
 - **URL as state**: All filter state lives in URL search params (managed by `src/hooks/useFilters.ts`). Params use underscores for spaces, commas as array delimiters. Use `encodeUrlParam`/`decodeUrlParam` from `src/lib/utils.ts` when adding new params.
 - **Modal state freeze**: When `ActionModal` is open, filters are frozen via `sessionStorage` (`actionModalOpen`, `actionModalReturnUrl`) so background state doesn't shift.
 - **Data hierarchy**: `Action` (raw item from JSON) → grouped into `WorkPackage` (by `work_package_number`, spanning multiple reports) → displayed in `WorkPackageCard` → detail in `ActionModal`.
@@ -24,9 +40,11 @@ npm run dev        # local dev server
 npm run build      # static export to /out
 npm run lint       # ESLint
 npm run typecheck  # tsc --noEmit
-npm run format     # Prettier
+npm run format     # Prettier (src/ only)
 uv run python python/prepare_actions_data.py  # regenerate public/data/actions.json
 ```
+
+The Husky pre-commit hook runs `npm run typecheck`. There is no test suite.
 
 ## Conventions
 
@@ -74,8 +92,7 @@ All badge rendering must use the specialized wrappers in `src/components/Badges.
 
 ## Python
 
-- Always use `uv`: `uv add <package>`, `uv run python <script>`
-- Data pipeline: `python/prepare_actions_data.py` → writes `public/data/actions.json`
+- Always use `uv`: `uv add <package>`, `uv run python <script>` (CI uses `uv sync --frozen`, so commit `uv.lock` changes)
 
 ## Before Making Changes
 
