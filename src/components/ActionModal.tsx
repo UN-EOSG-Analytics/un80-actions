@@ -345,19 +345,6 @@ export default function ActionModal({
               </>
             )}
 
-            {/* Next Steps */}
-            {action.upcoming_milestone && (
-              <>
-                <div className="my-3 border-t border-slate-200"></div>
-                <h3 className="mb-3 flex items-center gap-1.5 text-xs font-semibold tracking-wide text-slate-700 sm:text-sm">
-                  Next Steps
-                </h3>
-                <p className="text-sm leading-relaxed text-slate-700">
-                  {action.upcoming_milestone}
-                </p>
-              </>
-            )}
-
             {action.written_products && action.written_products.length > 0 && (
               <>
                 <div className="my-3 border-t border-slate-200"></div>
