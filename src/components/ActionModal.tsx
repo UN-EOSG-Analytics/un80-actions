@@ -349,25 +349,24 @@ export default function ActionModal({
               <>
                 <div className="my-3 border-t border-slate-200"></div>
                 <h3 className="mb-3 text-xs font-semibold tracking-wide text-slate-700 sm:text-sm">
-                  Forthcoming Products
+                  Products
                 </h3>
                 <ul className="list-disc space-y-1 pl-5 text-sm leading-relaxed text-slate-700">
                   {action.written_products.map((product, i) => {
-                    const dateMatch = product.match(
-                      /\s*\(([A-Za-z\d][A-Za-z\d\s–\-]*)\)\s*$/,
-                    );
-                    const name = dateMatch
-                      ? product.slice(0, dateMatch.index).trim()
-                      : product;
-                    const date = dateMatch ? dateMatch[1] : null;
+                    const name = product.name.replace(/\s*\([^()]*\)\s*$/, "").trim();
                     return (
                       <li key={i}>
-                        {name}
-                        {date && (
-                          <span className="text-slate-400">
-                            {" "}
-                            · <span className="italic">{date}</span>
-                          </span>
+                        {product.url ? (
+                          <a
+                            href={product.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-un-blue hover:underline"
+                          >
+                            {name}
+                          </a>
+                        ) : (
+                          name
                         )}
                       </li>
                     );

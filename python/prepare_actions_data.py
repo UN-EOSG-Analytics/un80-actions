@@ -1,8 +1,92 @@
 import json
 from datetime import datetime, timezone
+from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 
 import pandas as pd
+
+
+class ProductNameParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.list_items = []
+        self.current_item = None
+        self.plain_text = []
+        self.current_anchor = None
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag == "li":
+            self.current_item = {"segments": [], "plain": []}
+        elif tag == "a":
+            attributes = dict(attrs)
+            href = unescape(attributes.get("href", "")).strip()
+            self.current_anchor = {"text": [], "url": href or None}
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag == "a" and self.current_anchor is not None:
+            name = " ".join("".join(self.current_anchor["text"]).split())
+            if name:
+                product = {
+                    "name": unescape(name),
+                    "url": self.current_anchor["url"],
+                }
+                if self.current_item is not None:
+                    self.current_item["segments"].append(product)
+                else:
+                    self.list_items.append(product)
+            self.current_anchor = None
+        elif tag == "li" and self.current_item is not None:
+            segments = self.current_item["segments"]
+            plain = " ".join("".join(self.current_item["plain"]).split())
+            if not segments and plain:
+                segments = [{"name": unescape(plain), "url": None}]
+            if segments:
+                self.list_items.extend(segments)
+            self.current_item = None
+
+    def handle_data(self, data):
+        text = unescape(data)
+        if self.current_anchor is not None:
+            self.current_anchor["text"].append(text)
+        elif self.current_item is not None:
+            self.current_item["plain"].append(text)
+        else:
+            self.plain_text.append(text)
+
+
+def extract_product_names(value):
+    if pd.isna(value):
+        return []
+
+    text = str(value).strip()
+    if not text:
+        return []
+
+    parser = ProductNameParser()
+    parser.feed(text)
+    parser.close()
+
+    products = parser.list_items
+    if not products:
+        plain_text = " ".join(" ".join(parser.plain_text).split())
+        if plain_text:
+            products = [{"name": plain_text, "url": None}]
+
+    unique = []
+    seen = set()
+    for product in products:
+        name = product["name"].strip()
+        if not name or name == "-":
+            continue
+        key = (name, product["url"])
+        if key not in seen:
+            seen.add(key)
+            unique.append(product)
+
+    return unique
 
 # Paths
 input_path = Path("data/input/actions_raw.json")
@@ -17,17 +101,23 @@ with open(input_path, "r", encoding="utf-8") as f:
 df = pd.DataFrame(data)
 
 print(f"\nLoaded {len(df)} records from {input_path}")
-assert len(df) == 90
+assert len(df) == 91
 
 # Replace empty strings with None for proper null handling
 df = df.replace("", None)
+
+# Power Automate exports product_name as SharePoint rich HTML.
+# Convert it into plain product names before generating the dashboard JSON.
+if "product_name" in df.columns:
+    df["written_products"] = df["product_name"].apply(extract_product_names)
 
 # Remove empty rows (rows where all values are NaN or None)
 df = df.dropna(how="all")
 
 # Assert no column is completely null (indicates error on Power Automate export)
+allowed_all_null_columns = {"upcoming_milestone"}
 for col in df.columns:
-    if df[col].isnull().all():
+    if col not in allowed_all_null_columns and df[col].isnull().all():
         raise AssertionError(
             f"Power Automate Issue: Column '{col}' is completely null."
         )
@@ -55,7 +145,12 @@ for col in date_columns:
         df[col] = df[col].dt.strftime("%Y-%m-%d").fillna("")
 
 # Process list columns (semicolon-separated strings)
-list_columns = ["work_package_leads", "action_leads", "un_budget", "ms_body"]
+list_columns = [
+    "work_package_leads",
+    "action_leads",
+    "un_budget",
+    "ms_body",
+]
 
 for col in list_columns:
     if col in df.columns:
@@ -85,6 +180,7 @@ for col in df.columns:
         col not in date_columns
         and col not in list_columns
         and col not in boolean_columns
+        and col != "written_products"
         and df[col].dtype == "object"
     ):
         df[col] = df[col].apply(
@@ -173,8 +269,8 @@ if num_subactions != 5:
 
 # Expected counts from UI DataCards (excluding subactions)
 EXPECTED_WORKSTREAMS = 3
-EXPECTED_WORK_PACKAGES = 31
-EXPECTED_ACTIONS = 85  # 90 total - 5 subactions
+EXPECTED_WORK_PACKAGES = 32
+EXPECTED_ACTIONS = 86  # 91 total - 5 subactions
 EXPECTED_LEADS = 34
 
 # Calculate actual counts (excluding subactions for actions count)

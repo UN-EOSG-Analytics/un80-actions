@@ -1,5 +1,37 @@
 [
   {
+    "report":null,
+    "work_package_number":0,
+    "work_package_name":null,
+    "document_paragraph":null,
+    "action_number":0,
+    "indicative_activity":null,
+    "big_ticket":null,
+    "work_package_leads":[
+
+    ],
+    "first_milestone":null,
+    "first_milestone_deadline":null,
+    "final_milestone":null,
+    "final_milestone_deadline":null,
+    "doc_text":null,
+    "work_package_goal":null,
+    "action_entities":null,
+    "sub_action_details":null,
+    "action_leads":[
+
+    ],
+    "upcoming_milestone":null,
+    "updates":null,
+    "delivery_date":null,
+    "public_action_status":null,
+    "product_name":null,
+    "written_products":[
+
+    ],
+    "is_subaction":false
+  },
+  {
     "report":"WS3",
     "work_package_number":1,
     "work_package_name":"Peace operations (task delegation; review)",
@@ -23,10 +55,17 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Draft review of the future of peace operations (requested in GA resolution 79\/1) submitted for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-15",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass6F48190F5708417983907B52A63EC5F7\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><\/div><span lang=\"EN-US\" style=\"margin&#58;0px;color&#58;rgb(0, 0, 0);font-size&#58;9pt;text-align&#58;left;background-color&#58;rgb(255, 255, 255);line-height&#58;15.1083px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;\"><span style=\"margin&#58;0px;\">Expected in December<\/span><\/span><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -53,10 +92,17 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Draft review of the future of peace operations (requested in GA resolution 79\/1) submitted for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-15",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass5599FF4CA284406DA491DA3BF968250A\"><div><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/738\" title=\"Secretary-General’s information brief\">Secretary-General’s information brief<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s information brief",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/738"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -81,10 +127,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Humanitarian Response Plans for 2026 published in shorter and more digital format",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass2CBF7D0192FC45A9A2B52CD470A9D772\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/humanitarianaction.info\/document\/global-humanitarian-overview-2026\/article\/glance-17\" title=\"Finalized 2026 Humanitarian Needs and Response Plans (HNRPs)\">Finalized 2026 Humanitarian Needs and Response Plans (HNRPs)<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Finalized 2026 Humanitarian Needs and Response Plans (HNRPs)",
+        "url":"https:\/\/humanitarianaction.info\/document\/global-humanitarian-overview-2026\/article\/glance-17"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -109,10 +162,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Integrated supply chain operational in starter countries",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass7B6C935253074631BB9C35F2392FA053\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\">Expected in December<\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -137,10 +197,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Priority common services expanded to cover multiple agencies and contexts",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass9BB0BA42656245A6B0E4FB3CE9DCBA45\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-size&#58;14px;\">Expected in December<\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -165,10 +232,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Data collaborative established, scaling joint platforms, financing, capacities and standards",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass36F894B10F544965A134457D7CCD3381\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/742\" title=\"Secretary-General’s information brief&#58; 2 October 2026\" style=\"font-family&#58;Roboto, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size&#58;14px;\">Secretary-General’s information brief&#58; 2 October 2026<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s information brief: 2 October 2026",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/742"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -193,10 +267,14 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Initiative functioning system-wide, with joint messaging and strategies for priority crises",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass26B2DD11DAE543B386886DC85F9C3345\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><\/div><\/div>",
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -221,10 +299,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Relevant entities demonstrate clearer alignment in priority settings",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass87947891BD6647E08EE4A941BDBDF85E\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-size&#58;14px;\">Expected in December<\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -249,10 +334,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Benefits of complementarity demonstrated along priority routes",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassCC016C26AC5742AB9C165E19225E6EE3\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-size&#58;14px;\">Expected in December<\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -277,10 +369,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Benefits of federated, standards-based beneficiary data exchange demonstrated in priority contexts to inform scale-up",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClassB9CF865E499B4DD287AC483C8338E392\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/742\" title=\"Secretary-General’s information brief&#58; 2 October 2026\" style=\"font-size&#58;14px;font-family&#58;Roboto, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;\">Secretary-General’s information brief&#58; 2 October 2026<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s information brief: 2 October 2026",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/742"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -305,10 +404,17 @@
     "action_leads":[
       "USG OCHA"
     ],
-    "upcoming_milestone":"Cluster-defined roles for health and nutrition emergencies consolidated into practical guidance material",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassD045C1C90CF348D1AF53FAF67F76DE3C\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-size&#58;14px;\">Expected in December<\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -337,10 +443,17 @@
       "Administrator UNDP",
       "ED UNOPS"
     ],
-    "upcoming_milestone":"Initial analysis for the assessment completed for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-28",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass3502B1C8CADD45A8945C8819EECB15B3\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span lang=\"EN-US\" style=\"margin&#58;0px;color&#58;rgb(0, 0, 0);font-size&#58;9pt;text-align&#58;left;background-color&#58;rgb(255, 255, 255);line-height&#58;15.1083px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;\"><span style=\"margin&#58;0px;\">Revised <\/span><span style=\"margin&#58;0px;\">T<\/span><span style=\"margin&#58;0px;\">o<\/span><span style=\"margin&#58;0px;\">R<\/span><span style=\"margin&#58;0px;\">s<\/span><span style=\"margin&#58;0px;\"> for<\/span><span style=\"margin&#58;0px;\"> independent<\/span><span style=\"margin&#58;0px;\"> third-party assessment prepared<\/span><\/span><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Revised T o R s for independent third-party assessment prepared",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -369,10 +482,17 @@
       "ED UNFPA",
       "ED UN Women"
     ],
-    "upcoming_milestone":"Initial merger assessment completed for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-28",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassA45B974A197C4302B525472382C7CEE9\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span lang=\"EN-US\" style=\"margin&#58;0px;color&#58;rgb(0, 0, 0);font-size&#58;9pt;line-height&#58;15.1083px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;\"><span style=\"margin&#58;0px;\">Further evidence and analysis on <\/span><span style=\"margin&#58;0px;\">merger assessment submitted to the Boards<\/span><\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Further evidence and analysis on merger assessment submitted to the Boards",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -401,10 +521,14 @@
       "ED UNFPA",
       "ED UN Women"
     ],
-    "upcoming_milestone":"As part of strategic merger assessment (action 27), initial assessment of the UN system’s work on population statistics and related activities finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-28",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -429,10 +553,25 @@
     "action_leads":[
       "DSG"
     ],
-    "upcoming_milestone":"System-wide working group convened and building blocks for proposals for UN country teams reconfiguration finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassCE26073B48044CCE970F3476EA3C0706\"><div style=\"background-color&#58;transparent;font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);\"><span style=\"font-family&#58;Roboto, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size&#58;14px;text-align&#58;left;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><\/span><\/div><div style=\"background-color&#58;transparent;\"><span style=\"text-align&#58;left;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><p><\/p><ul><li><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/736\" title=\"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)\">Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)<\/a><\/li><li><font color=\"lab(26.9569 -1.47016 -15.6993)\" face=\"Roboto, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif\"><span style=\"\"><span style=\"font-family&#58;Roboto, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4123890?ln=en&amp;v=pdf\" title=\"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)\">ECOSOC OAS resolution adopted (E\/RES\/2026\/22)<\/a><\/span><br><\/span><\/font><\/li><li><font color=\"lab(26.9569 -1.47016 -15.6993)\" face=\"Roboto, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif\"><span style=\"font-family&#58;Roboto, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/754\" title=\"Progress note on UN Country Team Configuration\">Progress note on UN Country Team Configuration<\/a><br><\/span><\/font><\/li><\/ul><p><\/p><\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/736"
+      },
+      {
+        "name":"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4123890?ln=en&v=pdf"
+      },
+      {
+        "name":"Progress note on UN Country Team Configuration",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/754"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -457,10 +596,21 @@
     "action_leads":[
       "DSG"
     ],
-    "upcoming_milestone":"Initial proposal for strengthening and recalibrating of the RC system prepared for Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassE41BBD51454B4F86BFC3061E33B6EBC1\"><div style=\"background-color&#58;transparent;\"><ul><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4125009?ln=en&amp;v=pdf\" title=\"Secretary-General’s report issued (A\/81\/120)\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">Secretary-General’s report issued (<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">A\/81\/120<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">)<\/span><\/a><br><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><span style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4123890?ln=en&amp;v=pdf\" title=\"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)\">ECOSOC OAS resolution adopted (E\/RES\/2026\/22)<\/a><\/span><br><\/span><\/span><\/font><\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s report issued (A\/81\/120)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4125009?ln=en&v=pdf"
+      },
+      {
+        "name":"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4123890?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -485,10 +635,25 @@
     "action_leads":[
       "DSG"
     ],
-    "upcoming_milestone":"System-wide working group convened and proposal for a regional reset of capacities for sustainable development and institutionalization of Regional Integrated Platforms shared with the Secretary-General for his consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassFC828F129D9E42B0AD52FFEE8504E283\"><div style=\"background-color&#58;transparent;\"><ul><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4114680?ln=en&amp;v=pdf\" title=\"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">Secretary-General’s report issued (<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">A\/81\/75 – E\/2026\/61)<\/span><\/a><br><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4123890?ln=en&amp;v=pdf\" title=\"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">ECOSOC <\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">OAS <\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">resolution adopted (E\/RES\/2026\/22)<\/span><\/a><br><\/span><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><span style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/755\" title=\"Explanatory note on the Regional Reset\">Explanatory note on the Regional Reset<\/a><\/span><br><\/span><\/span><\/span><\/font><\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4114680?ln=en&v=pdf"
+      },
+      {
+        "name":"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4123890?ln=en&v=pdf"
+      },
+      {
+        "name":"Explanatory note on the Regional Reset",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/755"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -513,10 +678,17 @@
     "action_leads":[
       "DSG"
     ],
-    "upcoming_milestone":"Proposal for hosting regional capacities within the regional economic commissions is developed for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass8FC1D935EE0648C7A4CA26139CC8806C\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><\/div><p style=\"margin&#58;0px;font-weight&#58;normal;color&#58;windowtext;text-align&#58;left;\"><span lang=\"EN-US\" style=\"margin&#58;0px;line-height&#58;15.108333px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4114680?ln=en&amp;v=pdf\" title=\"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)\"><span style=\"margin&#58;0px;\">Secretary-General’s report issued (<\/span><span style=\"margin&#58;0px;\">A\/81\/75 – E\/2026\/61)<\/span><\/a><\/span><\/p><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4114680?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -543,10 +715,17 @@
       "USG DESA",
       "SG UNCTAD"
     ],
-    "upcoming_milestone":"Concept note delivered for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClassD8B5A442F18840B680112EB3ADD2A8C4\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/741\" title=\"Completed, issued\">Completed, issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/741"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -573,10 +752,17 @@
       "SG ITU",
       "Administrator UNDP"
     ],
-    "upcoming_milestone":"Expertise-on-demand approaches operational system-wide, including expertise catalogue and protocols",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-09-17",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass08F4B26F18E6460186D9546891A5BB37\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><\/div><p style=\"margin&#58;0px;font-weight&#58;normal;color&#58;windowtext;text-align&#58;left;\"><span lang=\"EN-US\" style=\"margin&#58;0px;line-height&#58;15.108333px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;\"><span style=\"margin&#58;0px;\">Draft ready, awaiting consultation with ITU\/UNDP post-DSG’s comments<\/span><\/span><\/p><\/div>",
+    "written_products":[
+      {
+        "name":"Draft ready, awaiting consultation with ITU\/UNDP post-DSG’s comments",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -603,10 +789,17 @@
       "SG ITU",
       "Administrator UNDP"
     ],
-    "upcoming_milestone":"Expertise-on-demand approaches operational system-wide, including expertise catalogue and protocols",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-09-17",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassB59FDF408F55426EAE51F02488B2D1DB\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;color&#58;rgba(0, 0, 0, 0.847);font-size&#58;11pt;\">Draft ready, awaiting consultation with ITU\/UNDP post-DSG’s comments<\/span><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Draft ready, awaiting consultation with ITU\/UNDP post-DSG’s comments",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -631,10 +824,17 @@
     "action_leads":[
       "HC OHCHR"
     ],
-    "upcoming_milestone":"Human Rights Group established",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClassF2396D10EACF4E168D94C6A8018E9D6C\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span lang=\"EN-US\" style=\"color&#58;rgba(0, 0, 0, 0.847);font-size&#58;11pt;margin&#58;0px;line-height&#58;15.108333px;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;\"><span style=\"margin&#58;0px;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/720\" title=\"Completed, issued\">Completed, issued<\/a><\/span><\/span><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/720"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -659,10 +859,17 @@
     "action_leads":[
       "USG Policy"
     ],
-    "upcoming_milestone":"Initial proposals prepared for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass7FD093C9D66B43FCBAC44A8EA4320B0E\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\">Expected in December<\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -687,10 +894,17 @@
     "action_leads":[
       "USG Policy"
     ],
-    "upcoming_milestone":"Initial proposals prepared for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass2443AE3D20CB41B2ADC5762D4835F55A\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><\/div><span style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\">Expected in December<\/span><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -715,10 +929,14 @@
     "action_leads":[
       "USG Policy"
     ],
-    "upcoming_milestone":"Interagency task forces and working groups streamlined around Regional Monthly Review",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-09-15",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -743,10 +961,14 @@
     "action_leads":[
       "USG Policy"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -771,10 +993,17 @@
     "action_leads":[
       "USG Policy"
     ],
-    "upcoming_milestone":"Consideration of mapping of relevant positions by the Secretary-General",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-27",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass96C92734BE2A46A99FEFBAA8D8B99316\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-family&#58;Roboto, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size&#58;14px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4121792?ln=en&amp;v=pdf\" title=\"Proposed Programme Budget for 2027\">Proposed Programme Budget for 2027<\/a><\/span><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Proposed Programme Budget for 2027",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4121792?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -801,10 +1030,25 @@
       "ASG DCO",
       "DSG"
     ],
-    "upcoming_milestone":"Proposal for the establishment of Regional Integrated Platforms developed as part of the overall proposal for a regional reset and shared with the Secretary-General for his consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass17224CF18CD64DB4BF71F98EA8C124DA\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><ul style=\"font-size&#58;14px;text-decoration-line&#58;none;text-decoration-style&#58;solid;\"><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4114680?ln=en&amp;v=pdf\" title=\"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">Secretary-General’s report issued (<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">A\/81\/75 – E\/2026\/61)<\/span><\/a><br><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4123890?ln=en&amp;v=pdf\" title=\"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\">ECOSOC<span>&#160;<\/span><\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\">OAS<span>&#160;<\/span><\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\">resolution adopted (E\/RES\/2026\/22)<\/span><\/a><br><\/span><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\"><span style=\"background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/755\" title=\"Explanatory note on the Regional Reset\">Explanatory note on the Regional Reset<\/a><\/span><\/span><\/span><\/span><\/font><\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4114680?ln=en&v=pdf"
+      },
+      {
+        "name":"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4123890?ln=en&v=pdf"
+      },
+      {
+        "name":"Explanatory note on the Regional Reset",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/755"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -831,10 +1075,25 @@
       "ASG DCO",
       "DSG"
     ],
-    "upcoming_milestone":"Proposal developed as part of the overall proposal for a regional reset and shared with the Secretary-General for his consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass2EAA45EEF4A34788A7E672E9FD460832\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><ul style=\"font-size&#58;14px;text-decoration-line&#58;none;text-decoration-style&#58;solid;\"><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4114680?ln=en&amp;v=pdf\" title=\"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">Secretary-General’s report issued (<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">A\/81\/75 – E\/2026\/61)<\/span><\/a><br><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4123890?ln=en&amp;v=pdf\" title=\"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\">ECOSOC<span>&#160;<\/span><\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\">OAS<span>&#160;<\/span><\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\">resolution adopted (E\/RES\/2026\/22)<\/span><\/a><br><\/span><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;\"><span style=\"background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/755\" title=\"Explanatory note on the Regional Reset\">Explanatory note on the Regional Reset<\/a><\/span><\/span><\/span><\/span><\/font><\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s report issued (A\/81\/75 – E\/2026\/61)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4114680?ln=en&v=pdf"
+      },
+      {
+        "name":"ECOSOC OAS resolution adopted (E\/RES\/2026\/22)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4123890?ln=en&v=pdf"
+      },
+      {
+        "name":"Explanatory note on the Regional Reset",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/755"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -861,10 +1120,17 @@
       "USG OCHA",
       "DSG"
     ],
-    "upcoming_milestone":"First progress report submitted to the Secretary-General covering the four areas: co-location of the offices, common performance management, clear accountabilty towards RC\/HCs and joint strategies for transitions and advocacy, and the Action Plan drafted for Secretary-General’s guidance",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-28",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass9564E2C5AA40485F9AEA600CFC047A82\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\">Expected in November<\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in November",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -891,10 +1157,14 @@
       "USG OCHA",
       "DSG"
     ],
-    "upcoming_milestone":"Draft proposal for simplifying country-level planning processes submitted for Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-28",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -923,10 +1193,17 @@
       "ED WFP",
       "Co-Chairs BIG"
     ],
-    "upcoming_milestone":"Single Unified Service Roadmap outline submitted for Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass496D124F92134865A4FA6A31BB8D08A8\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/692\" title=\"Completed, Issued\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/692"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -955,10 +1232,17 @@
       "ED WFP",
       "ED UNICEF"
     ],
-    "upcoming_milestone":"Proposal for integrated supply chain in starter countries submitted for Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass8B20A0A34FAC447C8878AE4C17C50F70\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/692\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/692"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -987,10 +1271,17 @@
       "ED WFP",
       "Co-Chairs BIG"
     ],
-    "upcoming_milestone":"Assessment framework for unified services finalized for Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassA20B52DA92774922A2D85A4F5A565919\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/692\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/692"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1019,10 +1310,17 @@
       "ED WFP",
       "Co-Chairs BIG"
     ],
-    "upcoming_milestone":"High-impact contexts for next phase of common country back offices identified for Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass4CF0B561CEFC4D579901284E851CD96F\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/692\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/692"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1051,10 +1349,17 @@
       "ED WFP",
       "Co-Chairs BIG"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassF1698BCEB9AA431B91C0F57125F11A7A\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/692\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/692"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1083,10 +1388,17 @@
       "SG ITU",
       "Co-Chairs DTN"
     ],
-    "upcoming_milestone":"Proposal for ICT consolidation options presented to UN System Chief Executives Board for Coordination",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-05-14",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass9DB2F5EE76E34FC3BC138B45EFF086DB\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/743\" title=\"Completed, Issued\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/743"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1115,10 +1427,17 @@
       "SG ITU",
       "Co-Chairs DTN"
     ],
-    "upcoming_milestone":"Portfolio of at least 3 high-impact use cases presented to UN80 Steering Committee",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-08",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass69114C2DA8034F7385A6A037EE62D926\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><\/div><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/743\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/743"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1147,10 +1466,14 @@
       "USG DESA",
       "ED UNICEF"
     ],
-    "upcoming_milestone":"UN System Data Commons site live with public data and statistics from at least 20+ entities",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-09-14",
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1179,10 +1502,21 @@
       "USG DESA",
       "ED UNICEF"
     ],
-    "upcoming_milestone":"Commitments made by system-wide leadership for a sustainable joint approach supporting the UN System Data Commons",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-27",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassE4729CE3A68A42E4A34ED6B486F95E63\"><ul><li><a href=\"https&#58;\/\/data.un.org\/\" title=\"Data Commons Launched\">Data Commons Launched<\/a><br><\/li><li>Information Brief Expected in December<\/li><\/ul><\/div>",
+    "written_products":[
+      {
+        "name":"Data Commons Launched",
+        "url":"https:\/\/data.un.org\/"
+      },
+      {
+        "name":"Information Brief Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1211,10 +1545,21 @@
       "USG DESA",
       "ED UNICEF"
     ],
-    "upcoming_milestone":"Initial data and statistics capacity contributions identified",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-27",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass82F80C81A5F541C1A0F99D574D72EFE4\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><ul style=\"font-size&#58;14px;text-decoration-line&#58;none;text-decoration-style&#58;solid;\"><li><a href=\"https&#58;\/\/data.un.org\/\" title=\"Data Commons Launched\">Data Commons Launched<\/a><br><\/li><li>Information Brief Expected in December<\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Data Commons Launched",
+        "url":"https:\/\/data.un.org\/"
+      },
+      {
+        "name":"Information Brief Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1240,10 +1585,21 @@
     "action_leads":[
       "ED UNITAR"
     ],
-    "upcoming_milestone":"Executive heads of UNITAR and UNSSC, together with Action 68 Team agree overall roadmap, detailed workplan, stakeholder engagement and key milestones.",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-31",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClassD52D22545CF44FCFA3AB671F0F34B1DD\"><div style=\"background-color&#58;transparent;\"><ul><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4121894?ln=en&amp;v=pdf\" title=\"Secretary-General’s report issued (A\/80\/787), for consideration by the GA\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">S<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">ecretary-<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">G<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">eneral<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">’s report <\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">issued (A\/80\/<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">787)<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">, for consideration by the GA<\/span><\/a><\/span><\/font><\/li><li><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4127779?ln=en&amp;v=pdf\" title=\"GA resolution adopted (A\/RES\/80\/306)\"><span style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;color&#58;rgba(0, 0, 0, 0.847);margin&#58;0px;\">GA resolution adopted (<\/span><span style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;color&#58;rgba(0, 0, 0, 0.847);margin&#58;0px;\">A\/RES\/80\/306)<\/span><\/a><\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General’s report issued (A\/80\/787), for consideration by the GA",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4121894?ln=en&v=pdf"
+      },
+      {
+        "name":"GA resolution adopted (A\/RES\/80\/306)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4127779?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1269,10 +1625,17 @@
     "action_leads":[
       "Rector UNU"
     ],
-    "upcoming_milestone":"UNU and UNRISD leadership review administrative framework to gather information regarding integration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassA1504F1D0E194DE5B5E6A4C77A1A4C43\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\">Expected in December<\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1299,10 +1662,17 @@
       "ED UNITAR",
       "Rector UNU"
     ],
-    "upcoming_milestone":"Plan in place on scope and key considerations of the system-wide mapping exercise",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassCB3CF07FAB5A4816B20D1DBC62A35115\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/768\" title=\"Secretary-General's information Brief\">Secretary-General's information Brief<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Secretary-General's information Brief",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/768"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1329,10 +1699,17 @@
       "SA Reform",
       "ASG DCO"
     ],
-    "upcoming_milestone":"Review report with recommendations for how to strengthen incentives for pooled funding finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-06-29",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass98F6DD637CC44C2FB47E6B427461500E\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/761\" title=\"Completed, Issued\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/761"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1359,10 +1736,17 @@
       "SA Reform",
       "ASG DCO"
     ],
-    "upcoming_milestone":"Analysis, mapping and categorization of all relevant data finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-29",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass4B805A1D07B941559FA5D906CB68D8D5\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/761\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/761"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1389,10 +1773,17 @@
       "SA Reform",
       "ASG DCO"
     ],
-    "upcoming_milestone":"Draft paper on strengthening the case for core funding finalized for discussion with UN80 Steering Committee",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-29",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassCA88C824ADEF4115BAD9BCBC592A854F\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/761\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/761"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1419,10 +1810,17 @@
       "SA Reform",
       "ASG DCO"
     ],
-    "upcoming_milestone":"Mapping of review mechanisms and relevant recommendations finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassD39D026F323D46979E014FF81E8D173A\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/761\" title=\"Completed, Issued\" style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/761"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1449,10 +1847,17 @@
       "USG Policy",
       "USG DGACM"
     ],
-    "upcoming_milestone":"Invitation to participate in survey shared with Member State delegates",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-28",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClassBA04BA462D4243C0B2DC85411B1A38E4\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/all-ad-hoc-working-group-documents\" title=\"More updates to be provided through the AHWG of Mandate Implementation Review\" style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;11pt;\">More updates to be provided through the AHWG of Mandate Implementation Review<\/a><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"More updates to be provided through the AHWG of Mandate Implementation Review",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/all-ad-hoc-working-group-documents"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1479,10 +1884,14 @@
       "USG Policy",
       "USG DGACM"
     ],
-    "upcoming_milestone":"Mapping of available system-wide support finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1509,10 +1918,17 @@
       "USG Policy",
       "USG DGACM"
     ],
-    "upcoming_milestone":"Initial concept note finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass74785AD50F514BDDB38599089C98ADA2\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/all-ad-hoc-working-group-documents\" title=\"More updates to be provided through the AHWG of Mandate Implementation Review\" style=\"font-size&#58;11pt;font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;\">More updates to be provided through the AHWG of Mandate Implementation Review<\/a><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"More updates to be provided through the AHWG of Mandate Implementation Review",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/all-ad-hoc-working-group-documents"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1537,10 +1953,17 @@
     "action_leads":[
       "CDC"
     ],
-    "upcoming_milestone":"Terms of reference developed and assessment lead proposed for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassA9D15FD973F74EE9B1FDA27CB6858005\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\">Expected in December<\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1565,10 +1988,14 @@
     "action_leads":[
       "CDC"
     ],
-    "upcoming_milestone":"Additional review instructions shared with relevant UN entities",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-30",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1593,10 +2020,14 @@
     "action_leads":[
       "CDC"
     ],
-    "upcoming_milestone":"Additional review instructions shared with relevant UN entities",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-10-31",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1621,10 +2052,17 @@
     "action_leads":[
       "SA Reform"
     ],
-    "upcoming_milestone":"Action plan finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-05-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass3E1E02024F834DABAC990D024A59B8F3\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/735\" title=\"Completed, Issued\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/735"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1651,10 +2089,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1681,10 +2123,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1711,10 +2157,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Proposal prepared for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1741,10 +2191,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1771,10 +2225,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1801,10 +2259,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1831,10 +2293,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1861,10 +2327,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1891,10 +2361,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1921,10 +2395,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Assessment of prerequisite actions prepared for Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -1951,10 +2429,17 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Concept note prepared for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClassAD16317D361546E0A5BCE7DCD0130789\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/725\" title=\"Completed, Issued\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/725"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -1981,10 +2466,14 @@
       "USG DPPA",
       "USG DPO"
     ],
-    "upcoming_milestone":"Recommendations prepared for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2009,10 +2498,17 @@
     "action_leads":[
       "USG ODA"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass2FB6644885B140CAB25AE9075267DE50\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;text-align&#58;left;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\">Ready to publish, awaiting UNICRI advancement<\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Ready to publish, awaiting UNICRI advancement",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2037,10 +2533,14 @@
     "action_leads":[
       "USG ODA"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2066,10 +2566,17 @@
     "action_leads":[
       "USG UNODC"
     ],
-    "upcoming_milestone":"Concept note on integration submitted to the Secretary-General",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-04-29",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass420EBD35809A4E1B8FF2214D69BDC51B\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><\/div><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;text-align&#58;left;\">Joint report <\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;text-align&#58;left;\">expected <\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;text-align&#58;left;\">in December<\/span><\/div>",
+    "written_products":[
+      {
+        "name":"Joint report expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2095,10 +2602,14 @@
     "action_leads":[
       "USG OCT"
     ],
-    "upcoming_milestone":"Specific measures to reinforce cooperation on counterterrorism and violent extremism proposed for consideration by the Global Counter-Terrorism Coordination Compact Committee",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-06-29",
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2125,10 +2636,14 @@
       "USG UNODC",
       "USG OCT"
     ],
-    "upcoming_milestone":"Reporting arrangements for the Director overseeing the UNODC Terrorism Prevention Branch adjusted to include the Under-Secretary-General for Counter-Terrorism",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-30",
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2155,10 +2670,21 @@
       "DSG",
       "ED UNAIDS"
     ],
-    "upcoming_milestone":"Terms of reference for a Working Group to develop a plan on the further transition and integration of UNAIDS into the UN system and beyond, in coherence with the UN80 Initiative, finalized",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-04",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass4E432D55BC96435CB2A1E1E9DC01C6BC\"><div style=\"background-color&#58;transparent;\"><ul><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><a href=\"https&#58;\/\/www.unaids.org\/en\/resources\/documents\/2026\/Agenda%20item%202&#58;%20Final%20report%20and%20plan%20of%20the%20PCB%20Working%20Group%20on%20the%20further%20transition%20and%20integration%20of%20UNAIDS%20into%20the%20UN%20system%20and%20beyond\" title=\"PCB Working Group Report\">PCB Working Group Report<\/a><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><a href=\"https&#58;\/\/www.unaids.org\/en\/resources\/documents\/2026\/Decisions\" title=\"PCB Decisions\">PCB Decisions<\/a><\/font><\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"PCB Working Group Report",
+        "url":"https:\/\/www.unaids.org\/en\/resources\/documents\/2026\/Agenda%20item%202:%20Final%20report%20and%20plan%20of%20the%20PCB%20Working%20Group%20on%20the%20further%20transition%20and%20integration%20of%20UNAIDS%20into%20the%20UN%20system%20and%20beyond"
+      },
+      {
+        "name":"PCB Decisions",
+        "url":"https:\/\/www.unaids.org\/en\/resources\/documents\/2026\/Decisions"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2183,10 +2709,14 @@
     "action_leads":[
       "SG"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Further work ongoing",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2213,10 +2743,17 @@
       "USG UNEP",
       "ES UNFCCC"
     ],
-    "upcoming_milestone":"Assessment of current arrangements and proposals on possible structural changes and programme realignments finalized for the Secretary-General’s consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-09-17",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass82684CE8F3AE48F2998CC604EF8A694B\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/753\" title=\"Completed, Issued\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/753"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2245,10 +2782,17 @@
       "ES ECA",
       "SG UNCTAD"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass14F3A26BEC9E4C028D54850F2765ABA8\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\">Expected in December<\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Expected in December",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2277,10 +2821,17 @@
       "ES ECA",
       "SG UNCTAD"
     ],
-    "upcoming_milestone":"Forthcoming",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass6D888467CD30454E9E0A32085B494354\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/media\/722\" title=\"Completed, Issued\">Completed, Issued<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Completed, Issued",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/media\/722"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2305,10 +2856,14 @@
     "action_leads":[
       "USG Policy"
     ],
-    "upcoming_milestone":"mandates.un.org updated with data for the proposed 2027 Programme Budget and proposed 2026\/27 Peacekeeping Budgets",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-15",
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2333,10 +2888,25 @@
     "action_leads":[
       "USG Policy"
     ],
-    "upcoming_milestone":"First set of digital tools launched and technical briefings for delegates set up",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-15",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassD1F1FBC9EBEE4BBA975A6089376DA158\"><div style=\"background-color&#58;transparent;\"><ul><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><span style=\"color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/transcripts.un.org\/\" title=\"A new transcript website is available\">A new transcript website is available<\/a><\/span><br><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\"><span style=\"font-size&#58;14.666667px;\"><a href=\"https&#58;\/\/mandates.un.org\/\" title=\"Updated mandate registry is available\"><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\">Updated<\/span><span style=\"text-decoration-line&#58;none;text-decoration-style&#58;solid;margin&#58;0px;color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;\"> mandate registry is available<\/span><\/a><br><\/span><\/font><\/li><li><font face=\"Calibri, Arial, Helvetica, sans-serif\">Further tools in development<\/font><\/li><\/ul><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"A new transcript website is available",
+        "url":"https:\/\/transcripts.un.org\/"
+      },
+      {
+        "name":"Updated mandate registry is available",
+        "url":"https:\/\/mandates.un.org\/"
+      },
+      {
+        "name":"Further tools in development",
+        "url":null
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2361,10 +2931,14 @@
     "action_leads":[
       "CDC"
     ],
-    "upcoming_milestone":"Assessment and potential relevant actions finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-27",
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2389,10 +2963,17 @@
     "action_leads":[
       "CDC"
     ],
-    "upcoming_milestone":"Assessment and potential actions finalized for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-01",
     "public_action_status":"Decision taken",
+    "product_name":"<div class=\"ExternalClass3B68A43B00DF4FFDB7F681B44E8487CC\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/www.un.org\/un80-initiative\/en\/all-ad-hoc-working-group-documents\" title=\"More updates to be provided through the AHWG of Mandate Implementation Review\" style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;11pt;\">More updates to be provided through the AHWG of Mandate Implementation Review<\/a><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"More updates to be provided through the AHWG of Mandate Implementation Review",
+        "url":"https:\/\/www.un.org\/un80-initiative\/en\/all-ad-hoc-working-group-documents"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2417,10 +2998,14 @@
     "action_leads":[
       "CDC"
     ],
-    "upcoming_milestone":"Draft action plan prepared for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-04-30",
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2445,10 +3030,14 @@
     "action_leads":[
       "CDC"
     ],
-    "upcoming_milestone":"Download count solutions implemented",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-03-31",
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2475,10 +3064,14 @@
       "USG DMSPC",
       "USG DOS"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":false
   },
   {
@@ -2505,10 +3098,14 @@
       "USG DMSPC",
       "USG DOS"
     ],
-    "upcoming_milestone":"No longer relevant",
+    "upcoming_milestone":null,
     "updates":"Decision taken, as per GA resolution 80\/242",
     "delivery_date":null,
     "public_action_status":"Decision taken",
+    "product_name":null,
+    "written_products":[
+
+    ],
     "is_subaction":true
   },
   {
@@ -2535,10 +3132,17 @@
       "USG DMSPC",
       "USG DOS"
     ],
-    "upcoming_milestone":"Proposal prepared for the Secretary-General's consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassBFC40C43BB954453B4B23709CB4887A1\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4121792?ln=en&amp;v=pdf\" title=\"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)\" style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12.000001px;text-align&#58;left;background-color&#58;rgb(255, 255, 255);\">Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4121792?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":false
   },
   {
@@ -2565,10 +3169,17 @@
       "USG DMSPC",
       "USG DOS"
     ],
-    "upcoming_milestone":"Proposals finalized for management consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-02-01",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassA9865DE574214A94B521EFE8A236249B\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"color&#58;rgba(0, 0, 0, 0.847);font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12px;text-align&#58;left;background-color&#58;rgb(255, 255, 255);display&#58;inline !important;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4121792?ln=en&amp;v=pdf\" title=\"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)\">Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)<\/a><\/span><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4121792?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":true
   },
   {
@@ -2595,10 +3206,17 @@
       "USG DMSPC",
       "USG DOS"
     ],
-    "upcoming_milestone":"Proposals finalized for management consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass58C3F2A4D6AA4F21B19EFE913A201F1E\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><\/div><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4121792?ln=en&amp;v=pdf\" title=\"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)\" style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12.000001px;text-align&#58;left;background-color&#58;rgb(255, 255, 255);\">Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)<\/a><\/div>",
+    "written_products":[
+      {
+        "name":"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4121792?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":true
   },
   {
@@ -2625,10 +3243,17 @@
       "USG DMSPC",
       "USG DOS"
     ],
-    "upcoming_milestone":"Proposals finalized for management consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-30",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClassF4DC1C1EB7F949CEB4105E5445D87620\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4121792?ln=en&amp;v=pdf\" title=\"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)\" style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12.000001px;\">Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)<\/a><br><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4121792?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":true
   },
   {
@@ -2655,10 +3280,17 @@
       "USG DMSPC",
       "USG DOS"
     ],
-    "upcoming_milestone":"Proposals finalized for management consideration",
+    "upcoming_milestone":null,
     "updates":null,
     "delivery_date":"2026-01-31",
     "public_action_status":"Further work ongoing",
+    "product_name":"<div class=\"ExternalClass7991FF970DB144C7AC211B58946E26C8\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><br><a href=\"https&#58;\/\/digitallibrary.un.org\/record\/4121792?ln=en&amp;v=pdf\" title=\"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)\" style=\"font-family&#58;Roboto, Roboto_EmbeddedFont, Roboto_MSFontService, sans-serif;font-size&#58;12.000001px;text-align&#58;left;background-color&#58;rgb(255, 255, 255);\">Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)<\/a><\/div><\/div>",
+    "written_products":[
+      {
+        "name":"Proposed Programme Budget for 2027 submitted, for decision by the GA (A\/81\/6)",
+        "url":"https:\/\/digitallibrary.un.org\/record\/4121792?ln=en&v=pdf"
+      }
+    ],
     "is_subaction":true
   }
 ]

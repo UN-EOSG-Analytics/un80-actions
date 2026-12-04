@@ -7,6 +7,11 @@
 // Action Types
 // ============================================================================
 
+export interface Product {
+  name: string;
+  url: string | null;
+}
+
 /**
  * Represents a UN action item with its associated metadata
  */
@@ -74,8 +79,8 @@ export interface Action {
   /** Sub-action details description or null (for subactions) */
   sub_action_details: string | null;
 
-  /** Forthcoming written products or null */
-  written_products: string[] | null;
+  /** Written products and optional document links */
+  written_products: Product[] | null;
 
   /** Action leads array */
   action_leads: string[];
