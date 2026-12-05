@@ -1,0 +1,84 @@
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent.parent
+SCRIPT = ROOT / "python" / "prepare_actions_data.py"
+
+
+class PrepareActionsDataTest(unittest.TestCase):
+    def test_blank_rows_are_ignored_and_products_are_updated(self):
+        records = json.loads(
+            (ROOT / "data" / "input" / "actions_raw.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        records = [row for row in records if any(row.values())]
+        records[0]["product_name"] = "<div>Updated <span>product</span></div>"
+        records.extend([{}, {}, {}])
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            input_dir = root / "data" / "input"
+            input_dir.mkdir(parents=True)
+            (input_dir / "actions_raw.json").write_text(
+                json.dumps(records), encoding="utf-8"
+            )
+            result = subprocess.run(
+                [sys.executable, "-X", "utf8", str(SCRIPT)],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            output = json.loads(
+                (root / "public" / "data" / "actions.json").read_text(
+                    encoding="utf-8"
+                )
+            )
+            self.assertEqual(len(output), 90)
+            self.assertTrue(all(row["action_number"] for row in output))
+            action = next(
+                row
+                for row in output
+                if row["action_number"] == int(records[0]["action_number"])
+                and row["work_package_number"] == int(records[0]["work_package_number"])
+            )
+            self.assertEqual(
+                action["written_products"], [{"name": "Updated product", "url": None}]
+            )
+
+    def test_missing_nonempty_record_fails_validation(self):
+        records = json.loads(
+            (ROOT / "data" / "input" / "actions_raw.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        records = [row for row in records if any(row.values())][1:]
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            input_dir = root / "data" / "input"
+            input_dir.mkdir(parents=True)
+            (input_dir / "actions_raw.json").write_text(
+                json.dumps(records), encoding="utf-8"
+            )
+            result = subprocess.run(
+                [sys.executable, "-X", "utf8", str(SCRIPT)],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+            )
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("Expected 90 non-empty records, got 89", result.stderr)
+            self.assertFalse((root / "public" / "data" / "actions.json").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

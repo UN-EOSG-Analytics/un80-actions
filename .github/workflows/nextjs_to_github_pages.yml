@@ -8,6 +8,8 @@ on:
     # Runs on pushes to the main branch
     push:
         branches: ["main"]
+        paths-ignore:
+            - "data/input/actions_raw.json"
 
     # Runs after the data processing workflow completes
     # This creates a workflow chain: when "Process raw actions data from Power Automate" finishes on main,
@@ -36,6 +38,7 @@ concurrency:
 jobs:
     # Build job
     build:
+        if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
         runs-on: ubuntu-latest
         steps:
             - name: Checkout

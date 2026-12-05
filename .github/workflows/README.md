@@ -4,12 +4,12 @@ This directory contains the GitHub Actions workflows for the UN80 Actions projec
 
 ## Workflows
 
-### `process_data.yml` - Process raw JSON data
+### `process_actions_data.yml` - Process raw JSON data
 
 **Triggers:**
 
 - Manual dispatch via GitHub Actions UI
-- Push to `main` branch (only if commit message contains "automated data update")
+- Push to `main` branch that changes `data/input/actions_raw.json`
 
 **Purpose:**
 
@@ -23,15 +23,15 @@ This directory contains the GitHub Actions workflows for the UN80 Actions projec
 3. Runs `python/prepare_actions_data.py` to process data
 4. Commits and pushes changes (if any)
 
-**Important:** This workflow only runs on pushes that contain "automated data update" in the commit message. This is triggered by Power Automate's daily push of `data/input/actions_raw.json` via the GitHub REST API. The workflow prevents running on its own commits (which use a different message) to avoid infinite loops.
+Blank export rows are removed before validation. Non-empty records and dashboard counts are validated before the processed data is written.
 
 ---
 
-### `nextjs.yml` - Deploy Next.js to GitHub Pages
+### `nextjs_to_github_pages.yml` - Deploy Next.js to GitHub Pages
 
 **Triggers:**
 
-- Push to `main` branch (except those with "automated data update" message)
+- Push to `main` branch, except pushes that only change `data/input/actions_raw.json`
 - Sucessful completion of "Process raw JSON data" workflow
 - Manual dispatch via GitHub Actions UI
 
@@ -49,11 +49,11 @@ This directory contains the GitHub Actions workflows for the UN80 Actions projec
 
 **Conditional Logic:**
 
-- **Skips** if triggered by a push with "automated data update" in the commit message (waits for `process_data.yml` to complete instead)
+- **Skips** raw-data-only pushes and failed data-processing runs, avoiding deployment of stale processed data
 - **Runs** if:
   - Manually dispatched, OR
-  - Triggered by `process_data.yml` workflow completion (and it succeeded), OR
-  - Triggered by a push without "automated data update" in the message
+  - Triggered by `process_actions_data.yml` workflow completion (and it succeeded), OR
+  - Triggered by a push that changes other files
 
 ---
 
@@ -62,15 +62,15 @@ This directory contains the GitHub Actions workflows for the UN80 Actions projec
 ### When data is updated (daily automated flow):
 
 1. **Power Automate** pushes `data/input/actions_raw.json` via GitHub REST API with commit message containing "automated data update" (runs daily)
-2. **`process_data.yml`** is triggered and runs to process the raw data
-3. **`process_data.yml`** commits processed data to `public/data/actions.json` with message "chore: automated data processing [GitHub Actions]"
-4. **`nextjs.yml`** is triggered by the workflow_run event (after `process_data.yml` completes successfully) and deploys the updated site
+2. **`process_actions_data.yml`** is triggered and runs to process the raw data
+3. **`process_actions_data.yml`** commits processed data to `public/data/actions.json` with message "chore: automated data processing [GitHub Actions]"
+4. **`nextjs_to_github_pages.yml`** is triggered after processing completes successfully and deploys the updated site
 
 ### When code is updated:
 
-1. **Developer** pushes code changes (without "automated data update" message)
-2. **`nextjs.yml`** runs directly and deploys the updated site
-3. **`process_data.yml`** does not run
+1. **Developer** pushes code changes
+2. **`nextjs_to_github_pages.yml`** runs directly and deploys the updated site
+3. **`process_actions_data.yml`** runs only if the raw data changed
 
 ### Manual triggers:
 

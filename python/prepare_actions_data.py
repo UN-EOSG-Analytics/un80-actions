@@ -105,18 +105,19 @@ with open(input_path, "r", encoding="utf-8") as f:
 df = pd.DataFrame(data)
 
 print(f"\nLoaded {len(df)} records from {input_path}")
-assert len(df) == 91
 
 # Replace empty strings with None for proper null handling
 df = df.replace("", None)
+
+# Remove empty export rows before adding derived fields.
+df = df.dropna(how="all")
+if len(df) != 90:
+    raise AssertionError(f"Expected 90 non-empty records, got {len(df)}.")
 
 # Power Automate exports product_name as SharePoint rich HTML.
 # Convert it into plain product names before generating the dashboard JSON.
 if "product_name" in df.columns:
     df["written_products"] = df["product_name"].apply(extract_product_names)
-
-# Remove empty rows (rows where all values are NaN or None)
-df = df.dropna(how="all")
 
 # Assert no column is completely null (indicates error on Power Automate export)
 allowed_all_null_columns = {"upcoming_milestone"}
@@ -273,8 +274,8 @@ if num_subactions != 5:
 
 # Expected counts from UI DataCards (excluding subactions)
 EXPECTED_WORKSTREAMS = 3
-EXPECTED_WORK_PACKAGES = 32
-EXPECTED_ACTIONS = 86  # 91 total - 5 subactions
+EXPECTED_WORK_PACKAGES = 31
+EXPECTED_ACTIONS = 85  # 90 total - 5 subactions
 EXPECTED_LEADS = 34
 
 # Calculate actual counts (excluding subactions for actions count)
