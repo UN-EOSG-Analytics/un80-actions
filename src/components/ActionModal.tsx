@@ -353,7 +353,6 @@ export default function ActionModal({
                 </h3>
                 <ul className="list-disc space-y-1 pl-5 text-sm leading-relaxed text-slate-700">
                   {action.written_products.map((product, i) => {
-                    const name = product.name.replace(/\s*\([^()]*\)\s*$/, "").trim();
                     return (
                       <li key={i}>
                         {product.url ? (
@@ -363,10 +362,10 @@ export default function ActionModal({
                             rel="noopener noreferrer"
                             className="text-un-blue hover:underline"
                           >
-                            {name}
+                            {product.name}
                           </a>
                         ) : (
-                          name
+                          product.name
                         )}
                       </li>
                     );
