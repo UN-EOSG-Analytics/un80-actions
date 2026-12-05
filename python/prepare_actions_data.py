@@ -23,6 +23,8 @@ class ProductNameParser(HTMLParser):
             attributes = dict(attrs)
             href = unescape(attributes.get("href", "")).strip()
             self.current_anchor = {"text": [], "url": href or None}
+        elif tag == "br" and self.current_item is None and self.current_anchor is None:
+            self.plain_text.append(" ")
 
     def handle_endtag(self, tag):
         tag = tag.lower()
@@ -46,6 +48,8 @@ class ProductNameParser(HTMLParser):
             if segments:
                 self.list_items.extend(segments)
             self.current_item = None
+        elif tag in {"div", "p"} and self.current_item is None and self.current_anchor is None:
+            self.plain_text.append(" ")
 
     def handle_data(self, data):
         text = unescape(data)
@@ -71,7 +75,7 @@ def extract_product_names(value):
 
     products = parser.list_items
     if not products:
-        plain_text = " ".join(" ".join(parser.plain_text).split())
+        plain_text = " ".join("".join(parser.plain_text).split())
         if plain_text:
             products = [{"name": plain_text, "url": None}]
 
