@@ -85,7 +85,10 @@ export interface Action {
   /** Action leads array */
   action_leads: string[];
 
-  /** Progress to date text from progress report */
+  /** Raw progress text from the Power Automate progress_per_action column */
+  progress_per_action?: string | null;
+
+  /** Progress to date text shown in the action modal (from progress_per_action) */
   progress_to_date: string | null;
 }
 

@@ -6,20 +6,10 @@ import progressData from "@data/actions_progress.json";
 
 // Build lookups from progress reports
 const nextStepsByAction = new Map<number, string>();
-const progressByAction = new Map<number, string>();
 // Actions whose next steps are explicitly cleared (completed), so that the
 // "Next Steps" section is suppressed rather than falling back to the Excel milestone
 const noNextStepsActions = new Set<number>();
 for (const wp of progressData as WorkPackageProgress[]) {
-  for (const item of wp.progressPerAction ?? []) {
-    if (!item.actionNumbers || !item.text) continue;
-    const nums = item.actionNumbers.match(/\d+/g);
-    if (nums) {
-      for (const n of nums) {
-        progressByAction.set(Number(n), item.text);
-      }
-    }
-  }
   for (const item of wp.nextStepsAndDecisions ?? []) {
     if (!item.actionNumbers) continue;
     const nums = item.actionNumbers.match(/\d+/g);
@@ -63,7 +53,12 @@ export function getActions(): Actions {
               product.name.trim() !== "-",
           )
         : null;
-      const progressToDate = progressByAction.get(action.action_number) ?? null;
+      const progressToDate =
+        typeof action.progress_per_action === "string" &&
+        action.progress_per_action.trim() &&
+        action.progress_per_action.trim() !== "-"
+          ? action.progress_per_action.trim()
+          : null;
       const noNextSteps = noNextStepsActions.has(action.action_number);
       return {
         ...action,
