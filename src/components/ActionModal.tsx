@@ -2,7 +2,6 @@
 
 import {
   ActionLeadsBadge,
-  DecisionStatusBadge,
   ShowMoreBadge,
   TeamBadge,
   WPLeadsBadge,
@@ -13,7 +12,6 @@ import {
   TooltipContent,
   TooltipTrigger,
 } from "@/components/Tooltip";
-import { ACTION_STATUS } from "@/constants/actionStatus";
 import { getDocumentReference, getDocumentUrl } from "@/constants/documents";
 import { normalizeTeamMemberForDisplay, encodeUrlParam } from "@/lib/utils";
 import type { Action } from "@/types";
@@ -319,23 +317,10 @@ export default function ActionModal({
         {/* Action Details Section */}
         <SectionCard title="Action Details">
           <div className="p-5">
-            {/* Decision Status */}
-            <div>
-              <h3 className="mb-1.5 text-xs font-semibold tracking-wide text-slate-700 sm:text-sm">
-                Status
-              </h3>
-              <DecisionStatusBadge
-                status={
-                  action.public_action_status ||
-                  ACTION_STATUS.FURTHER_WORK_ONGOING
-                }
-              />
-            </div>
-
             {/* Progress to Date */}
             {action.progress_to_date && (
               <>
-                <div className="my-3 border-t border-slate-200"></div>
+                <div className="my-3 border-t border-slate-200 first:hidden"></div>
                 <h3 className="mb-3 text-xs font-semibold tracking-wide text-slate-700 sm:text-sm">
                   Progress to Date
                 </h3>
@@ -347,7 +332,7 @@ export default function ActionModal({
 
             {action.written_products && action.written_products.length > 0 && (
               <>
-                <div className="my-3 border-t border-slate-200"></div>
+                <div className="my-3 border-t border-slate-200 first:hidden"></div>
                 <h3 className="mb-3 text-xs font-semibold tracking-wide text-slate-700 sm:text-sm">
                   Products
                 </h3>

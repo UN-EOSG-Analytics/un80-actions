@@ -7,6 +7,7 @@ import {
   CollapsibleTrigger,
 } from "@/components/ui/collapsible";
 import { Progress } from "@/components/ui/progress";
+import * as PopoverPrimitive from "@radix-ui/react-popover";
 import {
   getWorkPackageRating,
   RATING_MAX,
@@ -19,6 +20,49 @@ import {
 
 import type { WorkPackage, WorkPackageAction } from "@/types";
 import { ChevronDown, FileText, Menu } from "lucide-react";
+
+// Native title tooltips don't open on touch devices, so tap toggles a popover
+// while mouse hover still opens it on desktop.
+function RatingTooltip({
+  text,
+  children,
+}: {
+  text: string;
+  children: React.ReactNode;
+}) {
+  const [open, setOpen] = useState(false);
+  const [first, ...rest] = text.split("\n");
+
+  return (
+    <PopoverPrimitive.Root open={open} onOpenChange={setOpen}>
+      <PopoverPrimitive.Trigger asChild>
+        <div
+          role="button"
+          tabIndex={0}
+          className="flex shrink-0 cursor-help items-center gap-3 outline-none"
+          onPointerEnter={(e) => e.pointerType === "mouse" && setOpen(true)}
+          onPointerLeave={(e) => e.pointerType === "mouse" && setOpen(false)}
+        >
+          {children}
+        </div>
+      </PopoverPrimitive.Trigger>
+      <PopoverPrimitive.Portal>
+        <PopoverPrimitive.Content
+          side="top"
+          sideOffset={6}
+          collisionPadding={8}
+          onOpenAutoFocus={(e) => e.preventDefault()}
+          className="z-50 max-w-sm rounded-sm bg-black px-2 py-1 text-xs leading-snug text-white shadow-sm"
+        >
+          <p className="font-semibold">{first}</p>
+          {rest.map((line) => (
+            <p key={line}>{line}</p>
+          ))}
+        </PopoverPrimitive.Content>
+      </PopoverPrimitive.Portal>
+    </PopoverPrimitive.Root>
+  );
+}
 
 interface WorkPackageActionsProps {
   actions: WorkPackageAction[];
@@ -294,11 +338,7 @@ export function WorkPackageItem({
                 ["Delivery", rating.delivery, RATING_TOOLTIPS.delivery, "bg-un-blue", "bg-un-blue/25", "text-un-blue"],
               ] as const
             ).map(([label, value, tooltip, barOn, barOff, textColor]) => (
-              <div
-                key={label}
-                title={tooltip}
-                className="flex shrink-0 items-center gap-3"
-              >
+              <RatingTooltip key={label} text={tooltip}>
                 <span className="text-sm font-semibold whitespace-nowrap text-slate-500 sm:text-base">
                   {label}
                 </span>
@@ -319,12 +359,12 @@ export function WorkPackageItem({
                   </div>
                 ) : (
                   <span
-                    className={`text-sm font-semibold whitespace-nowrap sm:text-base ${textColor}`}
+                    className={`text-sm font-light whitespace-nowrap sm:text-base ${textColor}`}
                   >
                     {value ?? "N/A"}
                   </span>
                 )}
-              </div>
+              </RatingTooltip>
             ))}
           </div>
         </div>
