@@ -8,10 +8,10 @@ import {
 } from "@/components/ui/collapsible";
 import { Progress } from "@/components/ui/progress";
 import {
-  ACTION_STATUS,
-  getStatusStyles,
-  isDecisionTaken,
-} from "@/constants/actionStatus";
+  getWorkPackageRating,
+  RATING_MAX,
+  RATING_TOOLTIPS,
+} from "@/constants/workPackageRatings";
 import {
   actionMatchesProductMonths,
   actionMatchesProductCategories,
@@ -183,56 +183,14 @@ export function WorkPackageItem({
   onSelectWorkstream,
   showProgress = false,
   searchQuery = "",
-  selectedActions = [],
-  selectedTeamMembers = [],
   selectedActionStatus = [],
   selectedProductMonth = [],
   selectedProductType = [],
-  originalActionsCount,
 }: WorkPackageItemProps) {
   // Calculate animation duration: base 150ms + 30ms per action, capped at 400ms
   const collapsibleDuration = Math.min(150 + wp.actions.length * 30, 400);
 
-  // Use the original total count if provided, otherwise use current actions length
-  const totalActionsCount = originalActionsCount ?? wp.actions.length;
-
-  // Count actions by status for dot coloring
-  const decisionTakenCount = wp.actions.filter((a) =>
-    isDecisionTaken(a.actionStatus),
-  ).length;
-
-  // Calculate matched actions for filter display
-  const hasActiveSearch = searchQuery.trim().length > 0;
-  const hasActiveStatusFilter = selectedActionStatus.length > 0;
-  const hasActiveProductMonthFilter = selectedProductMonth.length > 0;
-  const hasActiveProductTypeFilter = selectedProductType.length > 0;
-  const hasActiveActionFilter = selectedActions.length > 0;
-  const hasActiveTeamMemberFilter = selectedTeamMembers.length > 0;
-  const hasActiveFilter =
-    hasActiveSearch ||
-    hasActiveStatusFilter ||
-    hasActiveProductMonthFilter ||
-    hasActiveProductTypeFilter ||
-    hasActiveActionFilter ||
-    hasActiveTeamMemberFilter;
-
-  const matchedActionsCount = hasActiveFilter
-    ? wp.actions.filter(
-        (action) =>
-          actionMatchesSearch(action, searchQuery) &&
-          actionMatchesStatus(action, selectedActionStatus) &&
-          actionMatchesProductMonths(
-            action.actionNumber,
-            wp.number,
-            selectedProductMonth,
-          ) &&
-          actionMatchesProductCategories(
-            action.actionNumber,
-            wp.number,
-            selectedProductType,
-          ),
-      ).length
-    : wp.actions.length;
+  const rating = getWorkPackageRating(wp.number);
 
   return (
     <Collapsible open={isOpen} onOpenChange={onToggle}>
@@ -325,68 +283,51 @@ export function WorkPackageItem({
           </div>
         </CollapsibleTrigger>
 
-        {/* Divider and Action Count/Header - Always visible when actions exist */}
-        {wp.actions.length > 0 && (
-          <div className="px-4 sm:px-6">
-            <div className="w-full border-t border-slate-200" />
-            {/* Cross-fade header section - fixed height container */}
-            {/* Animation timing: title animates first on expand, last on collapse */}
-            <div className="relative flex h-10 items-center">
-              {/* Collapsed state: "X Indicative Actions" */}
+        {/* Ratings */}
+        <div className="px-4 sm:px-6">
+          <div className="w-full border-t border-slate-200" />
+          <div className="flex flex-nowrap items-center justify-between gap-4 overflow-x-auto py-3">
+            {(
+              [
+                ["Design", rating.design, RATING_TOOLTIPS.design, "bg-un-blue", "bg-un-blue/25", "text-un-blue"],
+                ["Decisions", rating.decisions, RATING_TOOLTIPS.decisions, "bg-un-blue", "bg-un-blue/25", "text-un-blue"],
+                ["Delivery", rating.delivery, RATING_TOOLTIPS.delivery, "bg-un-blue", "bg-un-blue/25", "text-un-blue"],
+              ] as const
+            ).map(([label, value, tooltip, barOn, barOff, textColor]) => (
               <div
-                className={`absolute left-0 flex items-center gap-2 transition-opacity duration-300 ease-out ${
-                  isOpen ? "pointer-events-none opacity-0" : "opacity-100"
-                }`}
+                key={label}
+                title={tooltip}
+                className="flex shrink-0 items-center gap-3"
               >
-                <span className="text-sm font-semibold text-slate-500 sm:text-base">
-                  {hasActiveFilter
-                    ? `${matchedActionsCount}/${totalActionsCount} Indicative ${totalActionsCount === 1 ? "Action" : "Actions"}`
-                    : `${totalActionsCount} Indicative ${totalActionsCount === 1 ? "Action" : "Actions"}`}
+                <span className="text-sm font-semibold whitespace-nowrap text-slate-500 sm:text-base">
+                  {label}
                 </span>
-              </div>
-              {/* Expanded state: "Indicative Actions" header with count and dots */}
-              <div
-                className={`absolute left-0 flex items-center gap-2 transition-opacity duration-300 ease-out ${
-                  isOpen ? "opacity-100" : "pointer-events-none opacity-0"
-                }`}
-              >
-                <h3 className="text-left text-sm font-semibold text-slate-900 sm:text-base">
-                  {hasActiveFilter
-                    ? `${matchedActionsCount}/${totalActionsCount} Indicative ${totalActionsCount === 1 ? "Action" : "Actions"}`
-                    : `${totalActionsCount} Indicative ${totalActionsCount === 1 ? "Action" : "Actions"}`}
-                </h3>
-              </div>
-              {/* Dots - shared between both states */}
-              <div className="absolute left-0 flex items-center gap-2">
-                <div
-                  style={{ width: "max-content" }}
-                  className="invisible text-sm font-semibold sm:text-base"
-                >
-                  {hasActiveFilter
-                    ? `${matchedActionsCount}/${totalActionsCount} Indicative ${totalActionsCount === 1 ? "Action" : "Actions"}`
-                    : `${totalActionsCount} Indicative ${totalActionsCount === 1 ? "Action" : "Actions"}`}
-                </div>
-                <div className="flex -space-x-1">
-                  {Array.from({ length: totalActionsCount }).map((_, i) => {
-                    const dotColor =
-                      i < decisionTakenCount
-                        ? getStatusStyles(ACTION_STATUS.DECISION_TAKEN).sidebar
-                            .selectedBar
-                        : getStatusStyles(ACTION_STATUS.FURTHER_WORK_ONGOING)
-                            .sidebar.selectedBar;
-                    return (
+                {typeof value === "number" ? (
+                  <div
+                    className="flex items-center gap-1"
+                    role="img"
+                    aria-label={`${label} rating ${value} out of ${RATING_MAX}`}
+                  >
+                    {Array.from({ length: RATING_MAX }).map((_, i) => (
                       <div
                         key={i}
-                        className={`h-3.5 w-3.5 rounded-full border-2 border-slate-100 transition-colors group-hover:border-[#E0F5FF] ${dotColor}`}
-                        style={{ zIndex: totalActionsCount - i }}
+                        className={`h-1.5 w-6 rounded-[1px] ${
+                          i < value ? barOn : barOff
+                        }`}
                       />
-                    );
-                  })}
-                </div>
+                    ))}
+                  </div>
+                ) : (
+                  <span
+                    className={`text-sm font-semibold whitespace-nowrap sm:text-base ${textColor}`}
+                  >
+                    {value ?? "N/A"}
+                  </span>
+                )}
               </div>
-            </div>
+            ))}
           </div>
-        )}
+        </div>
 
         {/* Top-right buttons */}
         <div className="absolute top-3 right-3 flex items-center gap-1.5">

@@ -48,7 +48,6 @@ export function WorkPackagesPageContent() {
     selectedActionStatus,
     setSelectedActionStatus,
     selectedProductMonth,
-    setSelectedProductMonth,
     selectedProductType,
     setSelectedProductType,
     sortOption,
@@ -427,11 +426,6 @@ export function WorkPackagesPageContent() {
                   onToggleShowAllUpcomingMilestones={() =>
                     setShowAllUpcomingMilestones(!showAllUpcomingMilestones)
                   }
-                  selectedProductMonth={selectedProductMonth}
-                  onSelectProductMonth={setSelectedProductMonth}
-                  selectedActionStatus={selectedActionStatus}
-                  onSelectActionStatus={setSelectedActionStatus}
-                  actions={actions}
                 />
               </section>
             </section>

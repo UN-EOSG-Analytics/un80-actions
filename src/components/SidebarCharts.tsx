@@ -3,20 +3,13 @@ import {
   TooltipContent,
   TooltipTrigger,
 } from "@/components/Tooltip";
-import {
-  ACTION_STATUS,
-  getStatusStyles,
-  isDecisionTaken,
-} from "@/constants/actionStatus";
 import type {
-  Action,
   LeadChartEntry,
   UpcomingMilestoneChartEntry,
   WorkPackageChartEntry,
   WorkstreamChartEntry,
 } from "@/types";
-import { getProductMonths } from "@/lib/productsTimeline";
-import { Activity, CalendarDays, Flag, Layers, Users } from "lucide-react";
+import { Flag, Layers, Users } from "lucide-react";
 import { SidebarChart, SidebarChartEntry } from "./SidebarChart";
 
 interface SidebarChartsProps {
@@ -53,17 +46,6 @@ interface SidebarChartsProps {
   onUpcomingMilestonesSearchChange: (query: string) => void;
   showAllUpcomingMilestones: boolean;
   onToggleShowAllUpcomingMilestones: () => void;
-
-  // Products per month chart
-  selectedProductMonth: string[];
-  onSelectProductMonth: (month: string[]) => void;
-
-  // Action Status filter
-  selectedActionStatus: string[];
-  onSelectActionStatus: (status: string[]) => void;
-
-  // Actions data for status counts
-  actions: Action[];
 }
 
 export function SidebarCharts({
@@ -76,29 +58,7 @@ export function SidebarCharts({
   selectedWorkstream,
   onSelectWorkstream,
   upcomingMilestonesData,
-  selectedProductMonth,
-  onSelectProductMonth,
-  selectedActionStatus,
-  onSelectActionStatus,
-  actions,
 }: SidebarChartsProps) {
-  // Action Status: only main actions (exclude subactions)
-  const mainActions = actions.filter(
-    (a) => !(a.sub_action_details && a.is_subaction),
-  );
-  const totalActions = mainActions.length;
-  const decisionTakenCount = mainActions.filter((a) =>
-    isDecisionTaken(a.public_action_status),
-  ).length;
-  const furtherWorkCount = totalActions - decisionTakenCount;
-
-  const productMonthEntries: SidebarChartEntry[] = getProductMonths().map(
-    (entry) => ({
-      label: entry.month,
-      count: entry.count,
-      value: entry.month,
-    }),
-  );
 
   const leadsChartEntries: SidebarChartEntry[] = leadsData.map((entry) => ({
     label: entry.lead,
@@ -191,129 +151,9 @@ export function SidebarCharts({
 
   return (
     <div className="flex w-full min-w-0 shrink-0 flex-col divide-y divide-slate-200 lg:w-[320px] lg:max-w-[320px] lg:border-l lg:pl-6">
-      {/* Action Status Chart */}
-      {totalActions > 0 && (
-        <div className="py-5 pl-4.5 first:pt-0">
-          <h3 className="mb-3 flex h-6.25 items-center gap-2 text-[17px] font-semibold text-slate-900">
-            <span className="flex h-5 w-5 items-center justify-center text-slate-500">
-              <Activity className="h-5 w-5" />
-            </span>
-            Action Status
-          </h3>
-
-          <div className="flex flex-col gap-1.5 pr-3">
-            {/* Further Work Ongoing */}
-            {(() => {
-              const statusKey = ACTION_STATUS.FURTHER_WORK_ONGOING;
-              const isSelected = selectedActionStatus.includes(statusKey);
-              const styles = getStatusStyles(statusKey);
-              const IconComponent = styles.icon.component;
-              const percentage =
-                totalActions > 0 ? (furtherWorkCount / totalActions) * 100 : 0;
-
-              return (
-                <button
-                  type="button"
-                  className={`group flex flex-col gap-1 rounded-md p-1 text-left transition-all duration-150 ${
-                    isSelected ? styles.sidebar.selectedBg : "hover:bg-slate-50"
-                  }`}
-                  onClick={() => {
-                    onSelectActionStatus(isSelected ? [] : [statusKey]);
-                  }}
-                >
-                  <div className="flex items-center gap-1.5">
-                    <IconComponent
-                      className={`h-4 w-4 shrink-0 ${styles.sidebar.icon}`}
-                    />
-                    <span className="text-[13px] font-medium text-slate-900">
-                      Further work ongoing
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <div
-                      className={`relative h-2 min-w-32 flex-1 overflow-hidden rounded-full ${styles.sidebar.barTrack}`}
-                    >
-                      <div
-                        className={`h-full rounded-full transition-all ${styles.sidebar.selectedBar}`}
-                        style={{ width: `${percentage}%` }}
-                      />
-                    </div>
-                    <span className="mr-1 w-9 text-right text-[14px] font-semibold text-slate-900 tabular-nums">
-                      {furtherWorkCount}
-                    </span>
-                  </div>
-                </button>
-              );
-            })()}
-
-            {/* Decision Taken */}
-            {(() => {
-              const statusKey = ACTION_STATUS.DECISION_TAKEN;
-              const isSelected = selectedActionStatus.includes(statusKey);
-              const styles = getStatusStyles(statusKey);
-              const IconComponent = styles.icon.component;
-              const percentage =
-                totalActions > 0
-                  ? (decisionTakenCount / totalActions) * 100
-                  : 0;
-
-              return (
-                <button
-                  type="button"
-                  className={`group flex flex-col gap-1 rounded-md p-1 text-left transition-all duration-150 ${
-                    isSelected ? styles.sidebar.selectedBg : "hover:bg-slate-50"
-                  }`}
-                  onClick={() => {
-                    onSelectActionStatus(isSelected ? [] : [statusKey]);
-                  }}
-                >
-                  <div className="flex items-center gap-1.5">
-                    <IconComponent
-                      className={`h-4 w-4 shrink-0 ${styles.sidebar.icon}`}
-                    />
-                    <span className="text-[13px] font-medium text-slate-900">
-                      Decision taken
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <div
-                      className={`relative h-2 min-w-32 flex-1 overflow-hidden rounded-full ${styles.sidebar.barTrack}`}
-                    >
-                      <div
-                        className={`h-full rounded-full transition-all ${styles.sidebar.selectedBar}`}
-                        style={{ width: `${percentage}%` }}
-                      />
-                    </div>
-                    <span className="mr-1 w-9 text-right text-[14px] font-semibold text-slate-900 tabular-nums">
-                      {decisionTakenCount}
-                    </span>
-                  </div>
-                </button>
-              );
-            })()}
-          </div>
-        </div>
-      )}
-
-      {/* Products by Month */}
-      {productMonthEntries.length > 0 && (
-        <div className="py-5">
-          <SidebarChart
-            title="Products by Month"
-            description="Work packages with expected products"
-            icon={<CalendarDays />}
-            data={productMonthEntries}
-            selectedValue={selectedProductMonth}
-            onSelectValue={onSelectProductMonth}
-            barWidth={105}
-            maxHeight={155}
-          />
-        </div>
-      )}
-
       {/* Upcoming Milestones */}
       {upcomingMilestonesChartEntries.length > 0 && (
-        <div className="py-5 pl-4.5">
+        <div className="py-5 pl-4.5 first:pt-0">
           {/* Header */}
           <h3 className="mb-3 flex h-6.25 items-center gap-2 text-[17px] font-semibold text-slate-900">
             <span className="flex h-5 w-5 items-center justify-center text-slate-500">
