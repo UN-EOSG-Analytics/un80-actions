@@ -27,6 +27,25 @@ for (const wp of progressData as WorkPackageProgress[]) {
   }
 }
 
+// Progress text comes from a rich-text field, so it can contain HTML tags and entities
+function cleanRichText(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  const text = value
+    .replace(/<\/(div|p)>|<br\s*\/?>/gi, "\n")
+    .replace(/<[^>]*>/g, "")
+    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&")
+    .replace(/[ \t]+\n/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+  return text && text !== "-" ? text : null;
+}
+
 /**
  * Get filtered actions data
  * Note: JSON is imported directly for optimal performance on GitHub Pages (static export)
@@ -53,12 +72,7 @@ export function getActions(): Actions {
               product.name.trim() !== "-",
           )
         : null;
-      const progressToDate =
-        typeof action.progress_per_action === "string" &&
-        action.progress_per_action.trim() &&
-        action.progress_per_action.trim() !== "-"
-          ? action.progress_per_action.trim()
-          : null;
+      const progressToDate = cleanRichText(action.progress_per_action);
       const noNextSteps = noNextStepsActions.has(action.action_number);
       return {
         ...action,

@@ -324,7 +324,7 @@ export default function ActionModal({
                 <h3 className="mb-3 text-xs font-semibold tracking-wide text-slate-700 sm:text-sm">
                   Progress to Date
                 </h3>
-                <p className="text-sm leading-relaxed text-slate-700">
+                <p className="text-sm leading-relaxed whitespace-pre-line text-slate-700">
                   {action.progress_to_date}
                 </p>
               </>
