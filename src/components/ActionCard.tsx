@@ -3,13 +3,10 @@
 import { useState } from "react";
 import {
   ActionLeadsBadge,
-  DecisionStatusBadge,
   TeamBadge,
   ShowMoreBadge,
 } from "@/components/Badges";
-import { CheckCircle2 } from "lucide-react";
 import { normalizeTeamMemberForDisplay, encodeUrlParam } from "@/lib/utils";
-import { isDecisionTaken } from "@/constants/actionStatus";
 import type { WorkPackageAction } from "@/types";
 
 /**
@@ -115,29 +112,20 @@ export function ActionItem({ action, searchQuery = "" }: ActionItemProps) {
     }
   };
 
-  // Completion status is based on action status, not time-based calculation
-  const isCompleted = isDecisionTaken(action.actionStatus);
-
   return (
     <div
       onClick={handleClick}
       className="group cursor-pointer rounded-lg border border-slate-200 bg-white p-4 transition-all hover:border-un-blue/30 hover:shadow-lg sm:p-5"
     >
-      {/* Header row: Action Number + Decision Status */}
+      {/* Header row: Action Number */}
       <div className="mb-2.5 flex items-center gap-2.5">
         <span className="rounded bg-un-blue/8 px-2 py-0.5 text-[10px] font-semibold tracking-wide text-un-blue uppercase sm:text-xs">
           Action {action.actionNumber || ""}
-        </span>
-        <span onClick={stopPropagationOnMobile} className="inline-flex">
-          <DecisionStatusBadge status={action.actionStatus} size="sm" />
         </span>
       </div>
 
       {/* Action description text - primary focus */}
       <div className="flex items-start gap-2">
-        {isCompleted && (
-          <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-un-blue" />
-        )}
         <p className="text-sm leading-snug font-medium text-slate-900 sm:text-[15px]">
           <HighlightedText text={action.text} query={searchQuery} />
           {action.subActionDetails && (
