@@ -18,7 +18,7 @@ class ProductNameParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
         if tag == "li":
-            self.current_item = {"segments": [], "plain": []}
+            self.current_item = {"segments": [], "plain": [], "parts": []}
         elif tag == "a":
             attributes = dict(attrs)
             href = unescape(attributes.get("href", "")).strip()
@@ -37,13 +37,25 @@ class ProductNameParser(HTMLParser):
                 }
                 if self.current_item is not None:
                     self.current_item["segments"].append(product)
+                    self.current_item["parts"].append(
+                        {"type": "link", "text": unescape(name), "url": product["url"]}
+                    )
                 else:
                     self.list_items.append(product)
             self.current_anchor = None
         elif tag == "li" and self.current_item is not None:
             segments = self.current_item["segments"]
             plain = " ".join("".join(self.current_item["plain"]).split())
-            if not segments and plain:
+            parts = self.current_item["parts"]
+            linked_urls = {
+                part["url"] for part in parts
+                if part["type"] == "link" and part["url"]
+            }
+            if len(linked_urls) == 1:
+                name = "".join(part["text"] for part in parts).strip()
+                if name:
+                    segments = [{"name": unescape(name), "url": next(iter(linked_urls))}]
+            elif not segments and plain:
                 segments = [{"name": unescape(plain), "url": None}]
             if segments:
                 self.list_items.extend(segments)
@@ -57,6 +69,7 @@ class ProductNameParser(HTMLParser):
             self.current_anchor["text"].append(text)
         elif self.current_item is not None:
             self.current_item["plain"].append(text)
+            self.current_item["parts"].append({"type": "text", "text": text})
         else:
             self.plain_text.append(text)
 

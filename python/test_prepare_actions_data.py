@@ -53,6 +53,54 @@ class PrepareActionsDataTest(unittest.TestCase):
                 action["written_products"], [{"name": "Updated product", "url": None}]
             )
 
+    def test_split_anchors_for_the_same_url_are_one_product(self):
+        records = json.loads(
+            (ROOT / "data" / "input" / "actions_raw.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        records = [row for row in records if any(row.values())]
+        action = next(row for row in records if int(row["action_number"]) == 15)
+        action["product_name"] = (
+            '<div><ul><li>'
+            '<a href="https://www.un.org/example">'
+            "Review (A/80/798"
+            "</a>-"
+            '<a href="https://www.un.org/example">'
+            "S/2026/600)"
+            "</a>"
+            "</li></ul></div>"
+        )
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            input_dir = root / "data" / "input"
+            input_dir.mkdir(parents=True)
+            (input_dir / "actions_raw.json").write_text(
+                json.dumps(records), encoding="utf-8"
+            )
+            result = subprocess.run(
+                [sys.executable, "-X", "utf8", str(SCRIPT)],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            output = json.loads(
+                (root / "public" / "data" / "actions.json").read_text(
+                    encoding="utf-8"
+                )
+            )
+            action_output = next(row for row in output if row["action_number"] == 15)
+            self.assertEqual(
+                action_output["written_products"],
+                [{
+                    "name": "Review (A/80/798-S/2026/600)",
+                    "url": "https://www.un.org/example",
+                }],
+            )
+
     def test_missing_nonempty_record_fails_validation(self):
         records = json.loads(
             (ROOT / "data" / "input" / "actions_raw.json").read_text(
