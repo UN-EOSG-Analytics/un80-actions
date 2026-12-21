@@ -275,12 +275,12 @@
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Further work ongoing",
-    "product_name":"<div class=\"ExternalClass87947891BD6647E08EE4A941BDBDF85E\"><div style=\"font-family&#58;Calibri, Arial, Helvetica, sans-serif;font-size&#58;11pt;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-size&#58;14px;\"><p style=\"margin&#58;0in 0in 8pt;line-height&#58;115%;font-size&#58;11pt;font-family&#58;Calibri, Arial, Helvetica, sans-serif;color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><span style=\"font-size&#58;10.0pt;font-family&#58;&quot;Arial&quot;,sans-serif;\"><\/span><\/p><ul><li><span style=\"font-size&#58;10.0pt;font-family&#58;&quot;Arial&quot;,sans-serif;\">The Secretary-General's information brief expected in December<\/span><\/li><\/ul><\/span><p><\/p><\/div><\/div>",
+    "product_name":"<div><ul><li><a href=\"https://www.fao.org/fileadmin/user_upload/en/XXX-1226-8/RBA%20Action%20Plan%20%28posted%20on%2015%20Dec%29.pdf\" title=\"UN Rome-Based Agencies Joint Action Plan\">UN Rome-Based Agencies Joint Action Plan</a></li></ul></div>",
     "progress_per_action":null,
     "written_products":[
       {
-        "name":"The Secretary-General's information brief expected in December",
-        "url":null
+        "name":"UN Rome-Based Agencies Joint Action Plan",
+        "url":"https://www.fao.org/fileadmin/user_upload/en/XXX-1226-8/RBA%20Action%20Plan%20%28posted%20on%2015%20Dec%29.pdf"
       }
     ],
     "is_subaction":false
