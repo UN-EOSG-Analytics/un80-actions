@@ -275,12 +275,12 @@
     "updates":null,
     "delivery_date":"2026-08-30",
     "public_action_status":"Further work ongoing",
-    "product_name":"<div><ul><li><a href=\"https://www.fao.org/fileadmin/user_upload/en/XXX-1226-8/RBA%20Action%20Plan%20%28posted%20on%2015%20Dec%29.pdf\" title=\"UN Rome-Based Agencies Joint Action Plan\">UN Rome-Based Agencies Joint Action Plan</a></li></ul></div>",
+    "product_name":"<div><ul><li><a href=\"https:\/\/www.fao.org\/fileadmin\/user_upload\/en\/XXX-1226-8\/RBA%20Action%20Plan%20%28posted%20on%2015%20Dec%29.pdf\" title=\"UN Rome-Based Agencies Joint Action Plan\">UN Rome-Based Agencies Joint Action Plan<\/a><\/li><\/ul><\/div>",
     "progress_per_action":null,
     "written_products":[
       {
         "name":"UN Rome-Based Agencies Joint Action Plan",
-        "url":"https://www.fao.org/fileadmin/user_upload/en/XXX-1226-8/RBA%20Action%20Plan%20%28posted%20on%2015%20Dec%29.pdf"
+        "url":"https:\/\/www.fao.org\/fileadmin\/user_upload\/en\/XXX-1226-8\/RBA%20Action%20Plan%20%28posted%20on%2015%20Dec%29.pdf"
       }
     ],
     "is_subaction":false
