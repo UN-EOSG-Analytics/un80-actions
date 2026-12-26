@@ -21,13 +21,14 @@ jobs:
             - name: Set up uv
               uses: astral-sh/setup-uv@v10.4.2
               with:
-                  enable-cache: true
+                  version: latest-known
+                  require-checksums: true
 
             - name: Install dependencies from lockfile
-              run: uv sync --frozen # Guarantees reproducible installs: The exact versions in the lock file are installed.
+              run: uv sync --locked # Guarantees reproducible installs: The exact versions in the lock file are installed.
 
             - name: Run data cleaning script
-              run: uv run python python/prepare_actions_data.py
+              run: uv run --locked python python/prepare_actions_data.py
 
             - name: Commit and push changes
               run: |
