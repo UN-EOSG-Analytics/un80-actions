@@ -2951,7 +2951,7 @@
     "updates":null,
     "delivery_date":"2026-03-15",
     "public_action_status":"Further work ongoing",
-    "product_name":"<div class=\"ExternalClassE873663EAA104A05A44129A050B418A0\"><div style=\"color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><ul style=\"\"><li style=\"\"><font face=\"Arial, sans-serif\"><span style=\"font-size&#58;13.3333px;\"><a href=\"https&#58;\/\/transcripts.un.org\/en\" title=\"United Nations Transcripts\">Transcription tool<\/a><\/span><\/font><\/li><\/ul><div><span style=\"font-size&#58;10.0pt;line-height&#58;115%;font-family&#58;&quot;Arial&quot;,sans-serif;\"><ul><li><span style=\"font-size&#58;10.0pt;line-height&#58;115%;font-family&#58;&quot;Arial&quot;,sans-serif;\"><a href=\"https&#58;\/\/mandates.un.org\/secretariat\" title=\"United Nations Mandate Registry\">Mandate registry<\/a><\/span><\/li><\/ul><\/span><\/div><div><font face=\"Arial, sans-serif\"><p><\/p><p><\/p><\/font><\/div><\/div><\/div>",
+    "product_name":"<div class=\"ExternalClassE873663EAA104A05A44129A050B418A0\"><div style=\"color&#58;rgb(50, 49, 48);background-color&#58;transparent;\"><ul style=\"\"><li style=\"\"><font face=\"Arial, sans-serif\"><span style=\"font-size&#58;13.3333px;\"><a href=\"https&#58;\/\/transcripts.un.org\/en\" title=\"United Nations Transcripts\">Transcription tool<\/a><\/span><\/font><\/li><\/ul><div><span style=\"font-size&#58;10.0pt;line-height&#58;115%;font-family&#58;&quot;Arial&quot;,sans-serif;\"><ul><li><span style=\"font-size&#58;10.0pt;line-height&#58;115%;font-family&#58;&quot;Arial&quot;,sans-serif;\"><a href=\"https&#58;\/\/mandates.un.org\/secretariat\" title=\"United Nations Mandate Registry\">Mandate registry<\/a><\/span><\/li><\/ul><div><div style=\"margin-top&#58;13.3333px;margin-bottom&#58;13.3333px;\"><ul style=\"font-size&#58;14px;background-color&#58;rgb(255, 255, 255);\"><li><font face=\"Arial, sans-serif\"><span style=\"font-size&#58;13.3333px;\"><a href=\"https&#58;\/\/open.un.org\/\" title=\"UN Transparency Portal\">UN Transparency Portal<\/a><\/span><\/font><\/li><\/ul><div style=\"margin&#58;0px;font-size&#58;14px;background-color&#58;rgb(255, 255, 255);\"><span style=\"font-size&#58;10pt;font-family&#58;Arial, sans-serif;\"><ul><li><span><a href=\"https&#58;\/\/results.un.org\/\" title=\"UN Results Portal\">UN Results Portal<\/a><\/span><\/li><\/ul><ul><li><span><a href=\"https&#58;\/\/daily.un.org\/\" title=\"UN Daily Delegates App\">UN Daily Delegates App<\/a><\/span><\/li><\/ul><\/span><\/div><\/div><br><\/div><div><p><\/p><br><\/div><\/span><\/div><div><font face=\"Arial, sans-serif\"><p><\/p><p><\/p><\/font><\/div><\/div><\/div><p><br><\/p>",
     "progress_per_action":null,
     "written_products":[
       {
@@ -2961,6 +2961,18 @@
       {
         "name":"Mandate registry",
         "url":"https:\/\/mandates.un.org\/secretariat"
+      },
+      {
+        "name":"UN Transparency Portal",
+        "url":"https:\/\/open.un.org\/"
+      },
+      {
+        "name":"UN Results Portal",
+        "url":"https:\/\/results.un.org\/"
+      },
+      {
+        "name":"UN Daily Delegates App",
+        "url":"https:\/\/daily.un.org\/"
       }
     ],
     "is_subaction":false
