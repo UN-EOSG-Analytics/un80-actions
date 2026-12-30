@@ -10,6 +10,12 @@ ROOT = Path(__file__).resolve().parent.parent
 SCRIPT = ROOT / "python" / "prepare_actions_data.py"
 
 
+def seed_published_data(root):
+    target = root / "public" / "data" / "actions.json"
+    target.parent.mkdir(parents=True)
+    target.write_bytes((ROOT / "public" / "data" / "actions.json").read_bytes())
+
+
 class PrepareActionsDataTest(unittest.TestCase):
     def test_blank_rows_are_ignored_and_products_are_updated(self):
         records = json.loads(
@@ -23,6 +29,7 @@ class PrepareActionsDataTest(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
+            seed_published_data(root)
             input_dir = root / "data" / "input"
             input_dir.mkdir(parents=True)
             (input_dir / "actions_raw.json").write_text(
@@ -74,6 +81,7 @@ class PrepareActionsDataTest(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
+            seed_published_data(root)
             input_dir = root / "data" / "input"
             input_dir.mkdir(parents=True)
             (input_dir / "actions_raw.json").write_text(
@@ -100,6 +108,58 @@ class PrepareActionsDataTest(unittest.TestCase):
                     "url": "https://www.un.org/example",
                 }],
             )
+
+    def test_empty_action_entities_keeps_published_values(self):
+        records = json.loads(
+            (ROOT / "data" / "input" / "actions_raw.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        records = [row for row in records if any(row.values())]
+        for index, row in enumerate(records):
+            row["action_entities"] = f"ENTITY-{index}"
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            input_path = root / "data" / "input" / "actions_raw.json"
+            input_path.parent.mkdir(parents=True)
+            output_path = root / "public" / "data" / "actions.json"
+
+            def run():
+                input_path.write_text(json.dumps(records), encoding="utf-8")
+                return subprocess.run(
+                    [sys.executable, "-X", "utf8", str(SCRIPT)],
+                    cwd=root,
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                )
+
+            def entities():
+                return {
+                    (row["action_number"], row["sub_action_details"]): row[
+                        "action_entities"
+                    ]
+                    for row in json.loads(output_path.read_text(encoding="utf-8"))
+                }
+
+            result = run()
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            published = entities()
+
+            # Reordered rows, including sub-actions, must keep their own values.
+            records.reverse()
+            for row in records:
+                row["action_entities"] = ""
+            result = run()
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertEqual(entities(), published)
+
+            # With nothing published to fall back on, the guard still applies.
+            output_path.unlink()
+            result = run()
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("'action_entities' is completely null", result.stderr)
 
     def test_missing_nonempty_record_fails_validation(self):
         records = json.loads(

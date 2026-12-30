@@ -105,6 +105,44 @@ def extract_product_names(value):
 
     return unique
 
+
+def keep_published_values(df, column, published_path):
+    """Fill a column that arrived completely empty from the last published data."""
+    if column in df.columns and df[column].notna().any():
+        return
+    if not published_path.exists():
+        return
+
+    action_fields = ["report", "work_package_number", "action_number"]
+
+    def key(row, fields):
+        return tuple(" ".join(str(row.get(field) or "").split()) for field in fields)
+
+    published = json.loads(published_path.read_text(encoding="utf-8"))
+    by_row = {
+        key(row, action_fields + ["sub_action_details"]): row.get(column)
+        for row in published
+    }
+    by_action = {}
+    for row in published:
+        by_action.setdefault(key(row, action_fields), []).append(row.get(column))
+
+    values = []
+    for row in df.to_dict("records"):
+        value = by_row.get(key(row, action_fields + ["sub_action_details"]))
+        # Sub-action text may have been edited; only fall back when unambiguous.
+        candidates = by_action.get(key(row, action_fields), [])
+        if value is None and len(candidates) == 1:
+            value = candidates[0]
+        values.append(value)
+    df[column] = pd.Series(values, index=df.index, dtype="object")
+
+    print(
+        f"⚠️  Warning: '{column}' is empty in the export; kept published values "
+        f"for {df[column].notna().sum()} of {len(df)} records"
+    )
+
+
 # Paths
 input_path = Path("data/input/actions_raw.json")
 output_path = Path("public/data/actions.json")
@@ -131,6 +169,9 @@ if len(df) != 90:
 # Convert it into plain product names before generating the dashboard JSON.
 if "product_name" in df.columns:
     df["written_products"] = df["product_name"].apply(extract_product_names)
+
+# The export intermittently drops this column; don't block the refresh or wipe it.
+keep_published_values(df, "action_entities", output_path)
 
 # Assert no column is completely null (indicates error on Power Automate export)
 allowed_all_null_columns = {"upcoming_milestone"}
